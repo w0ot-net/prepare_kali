@@ -35,6 +35,7 @@ def test_install_packages_include_requested_system_tools() -> None:
         "nuclei",
         "open-vm-tools",
         "open-vm-tools-desktop",
+        "ripgrep",
         "snmp",
         "ssh",
         "tailscale",

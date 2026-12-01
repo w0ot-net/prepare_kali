@@ -19,6 +19,7 @@ PACKAGES: list[str] = [
     "python3-psycopg2",
     "python3-pymssql",
     "python3-pymysql",
+    "ripgrep",
     "snmp",
     "ssh",
     "tailscale",
